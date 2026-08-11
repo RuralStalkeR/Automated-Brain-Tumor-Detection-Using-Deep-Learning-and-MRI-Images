@@ -16,7 +16,7 @@ The project was developed as a computer-aided detection research prototype and i
 
 ---
 
-## 🎯 Objectives
+## Objectives
 
 The primary objectives of this project are:
 
@@ -31,7 +31,7 @@ The primary objectives of this project are:
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 - 🧠 **CNN-based MRI classification**
 - 🔄 **Configurable model architectures**
@@ -53,7 +53,7 @@ The primary objectives of this project are:
 
 ---
 
-# 🏗️ System Architecture
+# System Architecture
 
 ```text
                          MRI Image
